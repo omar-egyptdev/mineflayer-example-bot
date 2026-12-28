@@ -1,0 +1,15 @@
+{
+  "name": "mineberry-bot",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "mineflayer": "^4.20.0",
+    "mineflayer-pathfinder": "^2.4.5",
+    "vec3": "^0.1.10",
+    "dotenv": "^16.4.5",
+    "@openrouter/sdk": "^0.9.11"
+  }
+}
